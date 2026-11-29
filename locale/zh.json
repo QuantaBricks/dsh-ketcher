@@ -1,7 +1,6 @@
 {
   "meta": {
     "title": "Ketcher 分子绘制",
-    "description": "画分子，把它的 SMILES 插进消息。点输入框工具栏右侧的苯环图标，画完按「插入 SMILES」。全部在本应用本地运行：不联网、不加智能体工具，只保留 SMILES 文本。首次打开需加载约 15 MB 化学引擎，稍等片刻。",
-    "detail": "docs/DETAIL.zh.md"
+    "description": "画分子，把它的 SMILES 插进消息。点输入框工具栏右侧的苯环图标，画完按「插入 SMILES」。全部在本应用本地运行：不联网、不加智能体工具，只保留 SMILES 文本。首次打开需加载约 15 MB 化学引擎，稍等片刻。"
   }
 }
