@@ -206,19 +206,19 @@ window.__ModuleLoader__.load({
       return h('style', { 'data-dsh-plugin': 'ketcher-draw', dangerouslySetInnerHTML: { __html: STYLES } })
     }
 
-    /** A benzene ring: hexagon plus the aromatic circle, legible at 16 px. */
+    /** A Kekulé benzene ring: hexagon with three alternating double bonds, legible at 16 px. */
     function MoleculeIcon() {
       return h(
         'svg',
         { viewBox: '0 0 16 16', width: 16, height: 16, 'aria-hidden': 'true', focusable: 'false' },
-        h('path', {
-          d: 'M8 2.5 12.76 5.25v5.5L8 13.5 3.24 10.75v-5.5Z',
-          fill: 'none',
-          stroke: 'currentColor',
-          strokeWidth: 1.25,
-          strokeLinejoin: 'round',
-        }),
-        h('circle', { cx: 8, cy: 8, r: 2.4, fill: 'none', stroke: 'currentColor', strokeWidth: 1.1 }),
+        h(
+          'g',
+          { fill: 'none', stroke: 'currentColor', strokeLinejoin: 'round', strokeLinecap: 'round' },
+          h('path', { d: 'M8 2.6 12.68 5.3v5.4L8 13.4 3.32 10.7V5.3Z', strokeWidth: 1.2 }),
+          h('path', { d: 'M4.6 6.2v3.6', strokeWidth: 0.95 }),
+          h('path', { d: 'M8.1 11.85 11.3 10', strokeWidth: 0.95 }),
+          h('path', { d: 'M11.3 6 8.1 4.15', strokeWidth: 0.95 }),
+        ),
       )
     }
 
