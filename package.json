@@ -1,6 +1,6 @@
 {
   "name": "dsh-ketcher",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "private": true,
   "description": "Draw a chemical structure in the composer and insert its SMILES",
   "license": "Apache-2.0",
