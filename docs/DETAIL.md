@@ -1,1 +1,1 @@
-![The structure dialog: draw a molecule, then press the highlighted Insert SMILES button to write its SMILES into the message](preview.png)
+![The molecule button at the right of the composer opens the structure dialog; pressing the highlighted Insert SMILES button writes the SMILES into the message](preview.png)
