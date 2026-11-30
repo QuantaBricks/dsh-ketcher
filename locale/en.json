@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "Ketcher molecule drawing",
-    "description": "Draw a molecule and put its SMILES into the message. Click the benzene icon at the right of the composer tool row, draw, then press Insert SMILES. Runs locally in this app: no network, no agent tool, and only the SMILES text is kept. The first opening loads a 15 MB chemistry engine, so it takes a moment."
+    "description": "Draw a molecule and put its SMILES into the message. Click the benzene icon at the right of the composer tool row, draw, then press Insert SMILES. Runs locally in this app: no network, no agent tool, and only the SMILES text is kept. The first opening loads a 15 MB chemistry engine, so it takes a moment.",
+    "detail": "docs/DETAIL.md"
   }
 }
